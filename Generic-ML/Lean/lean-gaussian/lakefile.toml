@@ -1,0 +1,11 @@
+name = "GenericMLGaussian"
+version = "0.1.0"
+defaultTargets = ["GenericMLGaussian"]
+
+[[lean_lib]]
+name = "GenericMLGaussian"
+
+[[require]]
+name = "ProbabilityApproximation"
+git = "https://github.com/Polarnova/ProbabilityApproximation.git"
+rev = "v0.9.6"
