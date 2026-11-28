@@ -1,0 +1,57 @@
+ℹ [6670/6872] Replayed ExtremalQR.ExtremeDesignDrift
+info: ././././ExtremalQR/ExtremeDesignDrift.lean:143:4: Try this: ring_nf
+ℹ [6745/6872] Replayed ExtremalQR.MarkedArrivals
+info: ././././ExtremalQR/MarkedArrivals.lean:265:20: Try this: ring_nf
+⚠ [6840/6872] Replayed ExtremalQR.WindowCount
+warning: ././././ExtremalQR/WindowCount.lean:25:0: automatically included section variable(s) unused in theorem 'ExtremalQR.PointProcess.VaguePointMeasure.count_window':
+  [BorelSpace E]
+  [T2Space E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace E] [T2Space E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6855/6872] Replayed ExtremalQR.AtomicPointMeasure
+warning: ././././ExtremalQR/AtomicPointMeasure.lean:12:0: automatically included section variable(s) unused in theorem 'ExtremalQR.PointProcess.atomMeasure_apply':
+  [Countable ι]
+  [TopologicalSpace E]
+  [T2Space E]
+  [BorelSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable ι] [TopologicalSpace E] [T2Space E] [BorelSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././ExtremalQR/AtomicPointMeasure.lean:52:2: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6856/6872] Replayed ExtremalQR.AtomicPointLaw
+warning: ././././ExtremalQR/AtomicPointLaw.lean:12:0: automatically included section variable(s) unused in theorem 'ExtremalQR.PointProcess.relatively_compact_open_basis':
+  [MeasurableSpace E]
+  [BorelSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace E] [BorelSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././ExtremalQR/AtomicPointLaw.lean:19:0: automatically included section variable(s) unused in theorem 'ExtremalQR.PointProcess.compactOpenBasis_union':
+  [T2Space E]
+  [MeasurableSpace E]
+  [BorelSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space E] [MeasurableSpace E] [BorelSpace E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6858/6872] Replayed ExtremalQR.ArrivalPointMeasure
+warning: ././././ExtremalQR/ArrivalPointMeasure.lean:18:0: automatically included section variable(s) unused in theorem 'ExtremalQR.PointProcess.arrival_locally_finite':
+  [CompactSpace D]
+  [MeasurableSpace D]
+  [BorelSpace D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace D] [MeasurableSpace D] [BorelSpace D] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6862/6872] Replayed ExtremalQR.PointTransport
+warning: ././././ExtremalQR/PointTransport.lean:30:0: automatically included section variable(s) unused in theorem 'ExtremalQR.PointProcess.transportPoints_eval':
+  [T2Space E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6863/6872] Replayed ExtremalQR.PaperPointAxis
+warning: ././././ExtremalQR/PaperPointAxis.lean:20:5: unused variable `h`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ././././ExtremalQR/PaperPointAxis.lean:59:14: unused variable `s`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6871/6872] Built ExtremalQR
+Build completed successfully.
