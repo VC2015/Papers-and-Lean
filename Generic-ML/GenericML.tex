@@ -1111,12 +1111,12 @@ for the split-specific statistics. Where a table reports a test, the bracketed $
    & \multicolumn{2}{c}{Elastic Net}  & \multicolumn{2}{c}{Neural Network} \\  [1mm]
  & ATE ($\beta_{1}$) & HET ($\beta_{2}$) & ATE ($\beta_{1}$) & HET ($\beta_{2}$) \\
  \cline{2-5}  \\ [-3mm]
-& 2.814 & 1.047 & 2.441 & 0.899 \\
-& (1.087,4.506) & (0.826,1.262) & (0.846,3.979) & (0.685,1.107) \\  \relax
-& [0.004] & [0.000] & [0.004] & [0.000] \\    [1mm]
+& 2.814 & 1.047 & 3.816 & 0.899 \\
+& (1.087,4.506) & (0.826,1.262) & (2.095,5.453) & (0.685,1.107) \\  \relax
+& [0.004] & [0.000] & [0.000] & [0.000] \\    [1mm]
    \hline\hline
 \end{tabular}
-\caption*{\footnotesize Notes: Medians over 250 splits.  Median Confidence Intervals ($\alpha=.05$) in parenthesis. P-values for the hypothesis that the parameter is equal to zero against the two-sided alternative in brackets.}
+\caption*{\footnotesize Notes: Medians over 250 splits.  Median Confidence Intervals ($\alpha=.05$) in parenthesis. P-values for the hypothesis that the parameter is equal to zero against the two-sided alternative in brackets. Column 3 reports the neural-network ATE from the corrected 250-split refit.}
 \end{table}
 
  We split by village-month because we want to learn how the effect varies with
@@ -1140,7 +1140,7 @@ The implementation details for the heterogeneity analysis follow Algorithm~\ref{
 
 Table \ref{table:Haryana_Best} compares the four ML methods for producing proxy predictors $S(Z_i)$ using the criteria in \eqref{define:lambda} and \eqref{define:lambda2}. We find that Elastic Net and Neural Network outperform the other methods, with Elastic Net beating Neural Network by a smaller margin than the other methods. Accordingly, we shall focus on these two methods for the rest of the analysis.
 
-Table \ref{table:Haryana_BLP} presents the results of the BLP of CATE on the ML proxies. We report estimates of the coefficients $\beta_1$ and $\beta_2$, which correspond to the ATE and heterogeneity loading (HET) parameters in the BLP. The ATE estimates in Columns 1 and 3 indicate that the package treatment increases the number of immunized children by $2.81$ based on elastic net estimates and by $2.44$ based on neural network estimates.  Reassuringly, these estimates are on either side of the raw difference in means ($2.77$). Focusing on the HET estimates, we find strong heterogeneity in treatment effects, as indicated by the statistically significant estimates. Moreover, the estimates ($1.047$ and $0.899$) are close to the unit slope of a calibrated proxy.
+Table \ref{table:Haryana_BLP} presents the results of the BLP of CATE on the ML proxies. We report estimates of the coefficients $\beta_1$ and $\beta_2$, which correspond to the ATE and heterogeneity loading (HET) parameters in the BLP. The estimated average effect of the intervention is $2.81$ additional children receiving the measles vaccine per village per month with elastic net and $3.82$ with the neural network. Both estimates exceed the raw treatment--control difference of $2.77$. Focusing on the HET estimates, we find strong heterogeneity in treatment effects, as indicated by the statistically significant estimates. Moreover, the estimates ($1.047$ and $0.899$) are close to the unit slope of a calibrated proxy.
 
 \begin{figure}[h]
 \caption{GATES of Immunization Incentives}
@@ -1174,7 +1174,7 @@ Control Mean & 2.431 & 12.580 & -9.916 & 1.058 &  9.576 & -8.544   \\
 \caption*{\footnotesize Notes: Medians over 250 splits. Median confidence interval $(\alpha =.05)$ in parenthesis. P-values for the hypothesis that the parameter is equal to zero against the two-sided alternative in brackets.}
 \end{table}
 
-Next, we estimate the GATES by quintiles of the ML proxies. Figure \ref{figure:Haryana_GATES} presents the estimated GATES coefficients  $\gamma_1,\ldots,\gamma_5$ along with joint confidence bands and the ATE estimates. In Table \ref{table:Haryana_GATES} we present the result from the hypothesis test that the difference of the ATE for the most and least affected groups is statistically significant. We find that this difference is $21.60$ and $18.13$  based on elastic net and neural network methods, respectively, and is statistically significant. Given that the ATE estimates in the whole population are about $2.5$, these results suggest a large and potentially policy-relevant heterogeneity.
+Next, we estimate the GATES by quintiles of the ML proxies. Figure \ref{figure:Haryana_GATES} presents the estimated GATES coefficients  $\gamma_1,\ldots,\gamma_5$ along with joint confidence bands and the ATE estimates. In Table \ref{table:Haryana_GATES} we present the result from the hypothesis test that the difference of the ATE for the most and least affected groups is statistically significant. The estimated differences between the most and least affected groups, $21.60$ for elastic net and $18.13$ for the neural network, are statistically significant and large relative to the corresponding average effects of $2.81$ and $3.82$.
 
 The analysis so far reveals very large heterogeneity, with two striking results. First, the results are very large for the most affected villages. In these villages, an average of $13.23$ extra children eligible for baseline incentives get the measles vaccines every month (starting from a mean of  $2.43$ in the elastic net estimation). Second, the impact is \emph{negative} and significant in the least affected villages (an average decline of $8.00$ immunization per month, starting from  $12.58$ in the elastic net estimation). It looks like in some contexts, the combined package of small incentives, reminders, and persuasion by members of the social network put people off immunization.
 

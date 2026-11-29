@@ -4,4 +4,4 @@ This audited and corrected version of the paper includes revisions to Lemma 4.1 
 
 The [Lean verification](Lean/) covers the formal statements of the paper and its appendices.
 
-[PDF](GenericML.pdf) · [LaTeX source](GenericML.tex)
+[PDF](GenericML.pdf) · [LaTeX source](GenericML.tex) · [Corrected Haryana replication script](Code/code1.R) ([replication package and data](https://doi.org/10.5281/zenodo.10871241))
